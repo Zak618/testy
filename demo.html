@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>TextEditor Demo</title>
+  <!-- Подключи свои переменные цветов раньше, если они у тебя в проекте -->
+  <style>
+    :root {
+      --primary-color: #6a5acd;
+      --primary-color-hover: #5a4fbf;
+      --secondary-color: #f9f9f9;
+      --tertiary-color: #cccccc;
+      --text-color: #333;
+      --subtext-color: #888; 
+      --background-color: #fff;
+      --border-color: #e0e0e0;
+      --card-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      --card-hover-shadow: 0 8px 12px rgba(0,0,0,0.15);
+      --card-view-more-shadow: 0 4px 12px rgba(106,90,205,0.3);
+      --card-view-more-gradient: linear-gradient(135deg,#f7f4ff 0%,#eae6ff 100%);
+      --font-default: 'Arial', sans-serif;
+    }
+  </style>
+  <link rel="stylesheet" href="./text-editor.css">
+</head>
+<body>
+  <h2>Мой текстовый редактор</h2>
+  <div id="editor"></div>
+
+  <script src="./text-editor.js"></script>
+  <script>
+    const ed = new TextEditor('#editor', { placeholder: 'Напишите что-нибудь…' });
+    // Пример: console.log(ed.getHTML());
+  </script>
+</body>
+</html>
